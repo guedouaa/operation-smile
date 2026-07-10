@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Operation Smile</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="assets/css/style.css">
+
+</head>
+
+<body>
+
+<!-- ================================= -->
+<!-- WELCOME -->
+<!-- ================================= -->
+
+<section id="welcomeScreen" class="screen active">
+
+    <div class="card">
+
+        <h1 id="typing"></h1>
+
+        <button id="startBtn">
+            ▶ Begin
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- LOADING -->
+<!-- ================================= -->
+
+<section id="loadingScreen" class="screen hidden">
+
+    <div class="card">
+
+        <h2 id="loadingText"></h2>
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- INTRO -->
+<!-- ================================= -->
+
+<section id="introScreen" class="screen hidden">
+
+    <div class="card">
+
+        <h1>ACCESS GRANTED</h1>
+
+        <p>Hello Explorer.</p>
+
+        <p>Someone spent days creating this mission.</p>
+
+        <p>Your objective is simple.</p>
+
+        <p>Make someone smile today.</p>
+
+        <button id="acceptMission">
+
+            I'm Ready →
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- MISSION 1 -->
+<!-- ================================= -->
+
+<section id="mission1" class="screen hidden">
+
+    <div class="card">
+
+        <h1>MISSION 01</h1>
+
+        <p>Question 1 / 5</p>
+
+        <p>
+            Collect the hidden letters from each mission to reveal the secret word.
+        </p>
+
+        <h2>
+
+            🍦 What's my favorite ice cream flavor?
+
+        </h2>
+
+        <button class="answer">
+
+            Vanilla 🍦
+
+        </button>
+
+        <button class="answer correct">
+
+            Pistachio 🌰
+
+        </button>
+
+        <button class="answer">
+
+            Strawberry 🍓
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- MISSION 02 -->
+<!-- ================================= -->
+
+
+<section id="mission2" class="screen hidden">
+
+    <div class="card">
+
+        <h1>MISSION 02</h1>
+
+        <p>Question 2 / 5</p>
+
+        <p>
+            Great job!
+        </p>
+
+        <p>
+            You unlocked your first letter.
+        </p>
+
+        <h2>
+            ⭐ Letter Unlocked: <span class="letter">S</span>
+        </h2>
+
+        <br>
+
+        <h2>
+            🍂 What is my favorite season?
+        </h2>
+
+        <br>
+
+        <button class="answer">
+            🌸 Spring
+        </button>
+
+        <button class="answer">
+            🍁 Autumn
+        </button>
+
+        <button class="answer correct">
+            ☀ Summer
+        </button>
+
+    </div>
+
+</section>
+
+<section id="mission3" class="screen hidden">
+
+    <div class="card">
+
+        <h1>MISSION 03</h1>
+
+        <p>Question 3 / 5</p>
+
+        <p>
+            Excellent work!
+        </p>
+
+        <p>
+            You unlocked your second letter.
+        </p>
+
+        <h2>
+            ⭐ Letter Unlocked: <span class="letter">M</span>
+        </h2>
+
+        <br>
+
+        <h2>
+            🕒 Which time of the day do I enjoy the most?
+        </h2>
+
+        <br>
+
+        <button class="answer">
+            🌅 Morning
+        </button>
+
+
+        <button class="answer correct">
+            🌙 Night
+        </button>
+
+    </div>
+
+</section>
+
+<section id="mission4" class="screen hidden">
+
+    <div class="card">
+
+        <h1>MISSION 04</h1>
+
+        <p>Question 4 / 5</p>
+
+        <p>
+            Excellent work!
+        </p>
+
+        <p>
+            You unlocked your third letter.
+        </p>
+
+        <h2>
+            ⭐ Letter Unlocked: <span class="letter">I</span>
+        </h2>
+
+        <br>
+
+        <h2>
+              Which fruit do I love the most?
+        </h2>
+
+        <br>
+
+        <button class="answer">
+            🍎 Apple
+        </button>
+
+        <button class="answer">
+            🍌 Banana
+        </button>
+
+        <button class="answer correct">
+            🍑 Peaches
+        </button>
+
+    </div>
+</section>
+
+    <section id="mission5" class="screen hidden">
+
+    <div class="card">
+
+        <h1>MISSION 05</h1>
+
+        <p>Question 5 / 5</p>
+
+        <p>
+            Excellent work!
+        </p>
+
+        <p>
+            You unlocked your fifth letter.
+        </p>
+
+        <h2>
+            ⭐ Letter Unlocked: <span class="letter">L</span>
+        </h2>
+
+        <br>
+
+        <h2>
+            🎬  What's my favorite type of movies?
+        </h2>
+
+        <br>
+
+        <button class="answer">
+            🕵️‍♂️ Action
+        </button>
+
+        <button class="answer correct">
+            💖 romcom 
+        </button>
+
+        <button class="answer">
+            🎭 Drama
+        </button>
+
+        
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- REWARD SCREEN -->
+<!-- ================================= -->
+
+<section id="rewardScreen" class="screen hidden">
+
+    <div class="card">
+
+        <h1>MISSION COMPLETED</h1>
+
+        <p>
+            Congratulations, Explorer.
+        </p>
+
+        <p>
+            You successfully completed every mission.
+        </p>
+
+        <br>
+
+
+        <button id="combineBtn" class="answer">
+
+            Reveal Secret Word
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- SECRET WORD -->
+<!-- ================================= -->
+
+<section id="wordScreen" class="screen hidden">
+
+    <div class="card">
+
+        <h2>The letters have been decrypted...</h2>
+
+        <br>
+
+        <h1 id="secretWord"></h1>
+
+        <br>
+
+        <p id="secretMessage"></p>
+
+        <br>
+
+        <button id="continueBtn" class="answer">
+
+            Continue →
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- INVITATION -->
+<!-- ================================= -->
+
+<section id="invitationScreen" class="screen hidden">
+
+    <div class="card">
+
+        <h1>One Last Mission...</h1>
+
+        <p>
+
+            Meet me.
+
+        </p>
+
+        <p>
+
+            Saturday • 11:00 PM
+
+        </p>
+
+        <p>
+
+            Bring your best smile.
+
+        </p>
+
+        <p>
+
+            I'll take care of the rest.
+
+        </p>
+
+        <br>
+
+        <button id="acceptDate" class="answer">
+
+            Mission Accepted ❤️
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- ================================= -->
+<!-- FINAL SCREEN -->
+<!-- ================================= -->
+
+<section id="finalScreen" class="screen hidden">
+
+    <div class="card">
+
+        <h1>See You There ❤️</h1>
+
+        <br>
+
+        <p>
+            Thank you for completing Operation Smile.
+        </p>
+
+        <br>
+
+        <p>
+            I can't wait to see you.
+        </p>
+
+        <br><br>
+
+        <h2>❤️</h2>
+
+    </div>
+
+</section>
+
+<script src="assets/js/app.js"></script>
+</body>
+
+
+
+
