@@ -238,7 +238,6 @@ answers.forEach(button => {
 
 });
 
-                mission5.style.display = "flex";
 
 
 combineBtn.addEventListener("click", () => {
@@ -288,4 +287,3 @@ acceptDate.addEventListener("click", () => {
     finalScreen.style.display = "flex";
 
 });
-
