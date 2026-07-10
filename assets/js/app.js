@@ -43,7 +43,7 @@ const acceptDate = document.getElementById("acceptDate");
 // TYPEWRITER EFFECT
 // =====================================
 
-const welcomeText = "WELCOME.";
+const welcomeText = "WELCOME";
 let index = 0;
 
 function typeWriter() {
@@ -90,7 +90,7 @@ startBtn.addEventListener("click", () => {
 const messages = [
     "Initializing...",
     "Preparing Secret Files...",
-    "Mission Found ✅"
+    "Mission Found <3"
 ];
 
 function loadingAnimation() {
