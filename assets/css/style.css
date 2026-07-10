@@ -134,17 +134,27 @@ body{
 /* ========================= */
 
 .screen{
+    position:fixed;
+    top:0;
+    left:0;
 
     width:100%;
-    min-height:100vh;
+    height:100vh;
 
-    display:flex;
+    display:none;
 
     justify-content:center;
     align-items:center;
 
     padding:20px;
 
+    overflow-y:auto;
+
+    background:#050505;
+}
+
+.screen.active{
+    display:flex;
 }
 
 /* ========================= */
