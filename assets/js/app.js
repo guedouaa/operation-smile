@@ -74,8 +74,9 @@ typeWriter();
 
 startBtn.addEventListener("click", () => {
 
-  welcomeScreen.classList.remove("active");
-loadingScreen.classList.add("active");
+    welcomeScreen.style.display = "none";
+
+    loadingScreen.style.display = "flex";
 
     loadingAnimation();
 
@@ -124,8 +125,9 @@ function loadingAnimation() {
 
 function showMissionScreen(){
 
-    loadingScreen.classList.remove("active");
-introScreen.classList.add("active");
+    loadingScreen.style.display = "none";
+
+    introScreen.style.display = "flex";
 
 }
 
@@ -135,8 +137,9 @@ introScreen.classList.add("active");
 
 acceptMission.addEventListener("click", ()=>{
 
-    introScreen.classList.remove("active");
-mission1.classList.add("active");
+    introScreen.style.display = "none";
+
+    mission1.style.display = "flex";
 
 });
 
@@ -180,8 +183,8 @@ answers.forEach(button => {
 
             if (button.closest("#mission1")) {
 
-                mission1.classList.remove("active");
-                mission2.classList.add("active");
+                mission1.style.display = "none";
+                mission2.style.display = "flex";
 
             }
 
@@ -191,8 +194,8 @@ answers.forEach(button => {
 
             else if (button.closest("#mission2")) {
 
-               mission2.classList.remove("active");
-                mission3.classList.add("active");
+                mission2.style.display = "none";
+                mission3.style.display = "flex";
 
             }
 
@@ -202,8 +205,8 @@ answers.forEach(button => {
 
             else if (button.closest("#mission3")) {
 
-               mission3.classList.remove("active");
-                mission4.classList.add("active");
+                mission3.style.display = "none";
+                mission4.style.display = "flex";
 
             }
 
@@ -213,8 +216,8 @@ answers.forEach(button => {
 
             else if (button.closest("#mission4")) {
 
-                mission4.classList.remove("active");
-                mission5.classList.add("active");
+                mission4.style.display = "none";
+                mission5.style.display = "flex";
 
             }
 
@@ -224,9 +227,9 @@ answers.forEach(button => {
 
             else if (button.closest("#mission5")) {
 
-                mission5.classList.remove("active");
-                rewardScreen.classList.add("active");
-                
+                mission5.style.display = "none";
+                rewardScreen.style.display = "flex";
+
             }
 
         }, 700);
@@ -235,19 +238,13 @@ answers.forEach(button => {
 
 });
 
+                mission5.style.display = "flex";
 
 
+combineBtn.addEventListener("click", () => {
 
-
-    
-
-           combineBtn.addEventListener("click", () => {
-
-    rewardScreen.classList.remove("active");
-    wordScreen.classList.add("active");
-
-    secretWord.textContent = "";
-    secretMessage.textContent = "";
+    rewardScreen.style.display = "none";
+    wordScreen.style.display = "flex";
 
     const word = "SMILE";
 
@@ -258,7 +255,9 @@ answers.forEach(button => {
         if (i < word.length) {
 
             secretWord.textContent += word[i];
+
             i++;
+
             setTimeout(typeWord, 500);
 
         } else {
@@ -276,17 +275,17 @@ answers.forEach(button => {
 
 continueBtn.addEventListener("click", () => {
 
-     wordScreen.classList.remove("active");
-    invitationScreen.classList.add("active");
-    
+    wordScreen.style.display = "none";
+
+    invitationScreen.style.display = "flex";
 
 });
 
 acceptDate.addEventListener("click", () => {
 
-    
-     invitationScreen.classList.remove("active");
-    finalScreen.classList.add("active");
-    
+    invitationScreen.style.display = "none";
+
+    finalScreen.style.display = "flex";
+
 });
 
