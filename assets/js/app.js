@@ -237,11 +237,17 @@ answers.forEach(button => {
 
 
 
-combineBtn.addEventListener("click", () => {
 
-     rewardScreen.classList.remove("active");
-    wordScreen.classList.add("active");
+
     
+
+           combineBtn.addEventListener("click", () => {
+
+    rewardScreen.classList.remove("active");
+    wordScreen.classList.add("active");
+
+    secretWord.textContent = "";
+    secretMessage.textContent = "";
 
     const word = "SMILE";
 
@@ -252,9 +258,7 @@ combineBtn.addEventListener("click", () => {
         if (i < word.length) {
 
             secretWord.textContent += word[i];
-
             i++;
-
             setTimeout(typeWord, 500);
 
         } else {
